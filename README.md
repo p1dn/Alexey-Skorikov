@@ -7,7 +7,7 @@
 <h2 align="center">Умею работать с</h2>
 
    <a href="https://en.wikipedia.org/wiki/Adobe_Photoshop">
-    <img alt="Photoshop" title="Photoshop" height="48" width="48" src="https://n8e8z5u8.delivery.rocketcdn.me/wp-content/uploads/2019/12/Adobe_Photoshop_CC_icon-300x300.png"></a>
+    <img alt="Photoshop" title="Photoshop" height="48" width="48" src="https://github.com/user-attachments/assets/c9e96fc6-4285-4475-9810-22b5554b1ccf"></a>
     
   <a href="https://en.wikipedia.org/wiki/Git">
     <img alt="Git" title="Git" height="48" width="48" src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/git-icon.png"></a>
@@ -16,4 +16,4 @@
     <img alt="Linux" title="Linux" height="48" width="48" src="https://geex.x-kom.pl/wp-content/uploads/2021/03/Tux-Linux.png"></a>
 
   <a href="https://en.wikipedia.org/wiki/Visual_Studio">
-    <img alt="Visual Studio" title="Visual Studio" height="48" width="48" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Visual_Studio_Icon_2026.svg/1200px-Visual_Studio_Icon_2026.svg.png"></a>
+    <img alt="Visual Studio" title="Visual Studio" height="48" width="48" src="https://github.com/user-attachments/assets/7f1f7997-2856-4c5d-9ae7-90008950df6b"></a>
